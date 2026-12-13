@@ -39,7 +39,7 @@ public final class CalculatorFrame extends JFrame {
     private final JTextArea historyArea = new JTextArea();
     private final RoundPanel screenPanel = new RoundPanel(22);
     private final RoundPanel historyPanel = new RoundPanel(16);
-    private final JLabel title = new JLabel("24/ENG/043 24/ENG/035");
+    private final JLabel title = new JLabel("NOVA CAL ");
     private final JLabel subtitle = new JLabel("  CALCULATOR");
     private final List<KeyButton> buttons = new ArrayList<>();
     private final Deque<String> history = new ArrayDeque<>();
